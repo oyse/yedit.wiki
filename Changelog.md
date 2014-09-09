@@ -6,28 +6,28 @@
 
 ## 0.0.13 (01.01.2014)
   
-* Fixed issue 22.
-* Fixed issue 25.
+* Fixed issue 22 (from Google Code site).
+* Fixed issue 25 (from Google Code site).
 
 ## 0.0.12 (28.12.2013)
   
-* Fixed issue 42.
+* Fixed issue 42 (from Google Code site).
 * Added preference for setting severity of syntax errors (thanks to pulse00)
 
 ## 0.0.11 (19.07.2011)
 
-* Fixed issue 35
-* Fixed issue 36
-* Fixed issue 37
+* Fixed issue 35 (from Google Code site)
+* Fixed issue 36 (from Google Code site)
+* Fixed issue 37 (from Google Code site)
 * Thanks to user msanjose and Github users pulse00 and gnat42 for patches.
 
 ## 0.0.10 (13.11.2010)
 
-* Fixed issue 34.
-* Fixed issue 31.
+* Fixed issue 34 (from Google Code site).
+* Fixed issue 31 (from Google Code site).
 * ',' are no longer interpreted as part of unquoted scalars. This will make the syntax highlighter work better for some YAML documents than others. If you have characters like ',', '{', '}', '[', ']' it is recommended that you quote you scalars. This fixes issue 30.
 * A single quote with no space directly before is now allowed as part of unquoted scalars in the syntax highlighter. For instance "User's" are not highlighted as a scalar. This fixes issue 29.
-* Symfony Compatibility Mode has will now work better with PHP code in unquoted scalars. This partially fixes issue 28.
+* Symfony Compatibility Mode has will now work better with PHP code in unquoted scalars. This partially fixes issue 28 (from Google Code site).
 * Update SnakeYAML version.
 
 ## 0.0.9 (27.09.2009)
