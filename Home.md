@@ -39,7 +39,7 @@ The parsing for the outline view and the syntax checking use the [SnakeYAML](htt
 * 27.09.2009: Released version 0.0.9. This version adds a compatibility mode for Symfony configuration files. Thanks to the user kraven for reporting and helping me find an (hopefully) acceptable solution to the issue. See [[Changelog|Changelog]]
 * 19.07.2009: Released version 0.0.8. This version adds support for Eclipse templates. See [[Changelog|Changelog]] for details.
 * 30.06.2009: Released version 0.0.7. This version contains some significant fixes so I recommend all users to upgrade. See [[Changelog|Changelog]] for details.
-* 21.05.2009: Released version 0.0.6. This is a minor release, so most user probably won't need to updgrade. See [http://code.google.com/p/yedit/wiki/Changelog Changelog] for details.
+* 21.05.2009: Released version 0.0.6. This is a minor release, so most user probably won't need to updgrade. See [[Changelog|Changelog]] for details.
 * 14.05.2009: Added an Eclipse update site so that installation should be a bit easier. Please tell me if it doesn't work.
 * 14.05.2009: Released version 0.0.5. See [[Changelog|Changelog]] for details.  
 * 25.04.2009: Released version 0.0.4. See [[Changelog|Changelog]] for details.
