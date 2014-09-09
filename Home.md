@@ -26,7 +26,7 @@ The project is actively maintained, but my time to fix bugs and develop new feat
 
 The editor stable and it should work fine for most YAML files. YAML is a complex format to parse, so there is bound to be some cases that are not accounted for. Feel free to report any errors that you find.
 
-The parsing for the outline view and the syntax checking use the [http://code.google.com/p/snakeyaml/ SnakeYAML] parser and should correctly parse all YAML files that SnakeYAML will parse.
+The parsing for the outline view and the syntax checking use the [SnakeYAML](http://code.google.com/p/snakeyaml/ SnakeYAML) parser and should correctly parse all YAML files that SnakeYAML will parse.
 
 ## Project News
 
@@ -58,7 +58,7 @@ The parsing for the outline view and the syntax checking use the [http://code.go
   * Symfony compatibility mode
   * Formatting source (experimental)
 
-A more complete description of the features is found here: [http://code.google.com/p/yedit/wiki/Features Features]
+A more complete description of the features is found here: [[Features|Features]]
 
 ## Bugs, feature requests and feedback
 
