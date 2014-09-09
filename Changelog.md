@@ -32,7 +32,7 @@
 
 ## 0.0.9 (27.09.2009)
 
-# Added a compatibility mode for the PHP framework Symfony. Enabling this mode will remove some problems with using '%' in unquoted scalars. This feature is experimental as it is more or less a hack. Thanks to user kraven for reporting and helping me find a solution to this issue.
+* Added a compatibility mode for the PHP framework Symfony. Enabling this mode will remove some problems with using '%' in unquoted scalars. This feature is experimental as it is more or less a hack. Thanks to user kraven for reporting and helping me find a solution to this issue.
 
 ## 0.0.8 (19.07.2009)
 
