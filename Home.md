@@ -2,7 +2,7 @@ YEdit is an editor for editing YAML files. It is implemented as a Eclipse plugin
 
 ## Installation
 
-To install, download the .jar file from https://bintray.com/oyse/generic/YEdit/ and place in the _plugins_ directory of you Eclipse installation.
+To install, download the .jar file for the version you wish to install from http://dadacoalition.org/yedit/plugins and place in the _plugins_ directory of you Eclipse installation.
 
 _or_
 
